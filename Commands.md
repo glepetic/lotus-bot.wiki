@@ -1,17 +1,17 @@
 Here is a list of all the existing commands and their categories:
 
-### Basic commands
+## Basic commands
 
 * Help
 * Meme
 
-# Time commands
+## Time commands
 
 * Timezones
 * Now
 * Server Time
 
-# Host Commands
+## Host Commands
 
 * Host
 * Add
@@ -22,3 +22,11 @@ Here is a list of all the existing commands and their categories:
 * Promote
 * Quit
 * Finalise
+
+## StoryMaple Commands
+* Rank
+* Rank Number
+* Guild
+* Boss Roster
+* Who drops
+* What drops from
