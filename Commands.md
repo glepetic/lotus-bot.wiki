@@ -11,7 +11,7 @@ Here is a list of all the existing commands and their categories:
 * Now
 * Server Time
 
-## Host Commands
+## [Host Commands](https://www.google.com.ar)
 
 * Host
 * Add
