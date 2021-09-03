@@ -1,17 +1,17 @@
 Here is a list of all the existing commands and their categories:
 
-## Basic commands
+## Basic
 
 * Help
 * Meme
 
-## Time commands
+## Time
 
 * Timezones
 * Now
 * Server Time
 
-## [Host Commands](https://github.com/glepetic/lotus/wiki/Host-Commands)
+## [Host](https://github.com/glepetic/lotus/wiki/Host-Commands)
 
 * [Host](https://github.com/glepetic/lotus/wiki/Host-Commands#host)
 * Add
@@ -23,7 +23,7 @@ Here is a list of all the existing commands and their categories:
 * Quit
 * Finalise
 
-## StoryMaple Commands
+## StoryMaple
 * Rank
 * Rank Number
 * Guild
