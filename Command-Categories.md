@@ -1,4 +1,4 @@
-Here is a list of all the existing commands and their categories:
+Here is a list of all existing categories and their commands:
 
 ## Basic Commands
 
