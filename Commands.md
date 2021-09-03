@@ -13,7 +13,7 @@ Here is a list of all the existing commands and their categories:
 
 ## [Host Commands](https://github.com/glepetic/lotus/wiki/Host-Commands)
 
-* Host
+* [Host](https://github.com/glepetic/lotus/wiki/Host-Commands#host)
 * Add
 * Kick
 * Description Modify
