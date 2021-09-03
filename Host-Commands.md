@@ -34,7 +34,7 @@ Now let's go into detail with the available commands for the hosts...
 
 # Host
 
-This is the main command of the category. It's aliases for usage are: `~h` or `~host`
+This is the main command of the category. It's aliases for usage are: `~h` and `~host`
 
 The host command is used to start hosting an event in the text channel you send the command in. This will generate a basic automated message like the one seen in the introduction.
 
