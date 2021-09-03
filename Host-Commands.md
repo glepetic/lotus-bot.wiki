@@ -20,13 +20,15 @@ This means that if `@David|UnluckyAndy` wanted to host or cohost another event i
 
 ![Loading image](https://imgur.com/mGRvao8.png)
 
-The following section in the message is the description. This will display the message that the host chose for the hosted event. This description can always be modified with the description modify command.
+The following section in the message is the description. This will display the message that the host chose for the hosted event. This description can always be modified with the description modify command. In our example, the description chosen by the host was: `toad slayers sept 1 22:15`.
 
-Next, we have the Cohosts section which will show any existing cohosts for said event.
+Next, we have the Cohosts section which will show any existing cohosts for said event. The example does not have cohosts.
 
 Following up, the Roster section contains the list of signed up people to the event. This list can contain either discord user mentions like in the example or can just contain plain text which we will see examples of in the add command.
 
-Finally, the last section is a brief explanation of the reaction options that the users have available. People can react with (✔️) to join or with (❌) to leave the event hosted. As people react, the bot will refresh the list of signed up people and provide the total amount of members signed up. Another possible reaction is (👌) which is only usable by a host of the event and it automatically finishes said event.
+Finally, the last section is a brief explanation of the reaction options that the users have available.
+
+Users can react with (✔️) to join or with (❌) to leave the event hosted. As users react, the bot will refresh the list of signed up people and provide the total amount of members signed up. Another possible reaction is (👌) which is only usable by a host of the event and it automatically finishes said event.
 
 Now let's go into detail with the available commands for the hosts...
 
@@ -34,8 +36,12 @@ Now let's go into detail with the available commands for the hosts...
 
 This is the main command of the category. It's aliases for usage are: `~h` or `~host`
 
-The only parameter expected by this command is a description for the event. For example: `~h This is a test description`
+The host command is used to start hosting an event in the text channel you send the command in. This will generate a basic automated message like the one seen in the introduction.
 
-The usage for this 
+The only parameter expected by this command is a description for the event: `~h [description]`
 
-The host command is used to start hosting an event in the text channel you send the command in. This will generate an automated message with preset reactions so that 
+For example: `~h This is a test description`
+
+The usage for this would make the description section in the message display the following: `This is a test description`.
+
+The description message can contain both paragraphs and discord emojis as long as the bot is in the discord server which contains that emoji.
