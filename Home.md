@@ -1,4 +1,4 @@
-**Welcome to the LotusBot wiki!**
+## Welcome to the LotusBot wiki!
 
 This bot is just a personal project with a bunch of different features that are mainly oriented to make your life easier on a specific Maplestory Private Server.
 
